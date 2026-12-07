@@ -1,0 +1,20 @@
+{
+  "name": "shikou_lib",
+  "package": "shikou-lib",
+  "version": "1.0.0",
+  "title": "مكتبة shikou_lib — مكتبة sk_lib للغة APL للغة APL",
+  "description": "مكتبة sk_lib للغة APL. كلمات عربية للغة APL تلف حزمة sk_lib.",
+  "entry": "shikou_lib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "shikou-lib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "shikou_lib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-shikou_lib"
+}
